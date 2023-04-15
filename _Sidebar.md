@@ -1,6 +1,8 @@
 ### Background
 [[Origins of MycetOS Series 3]]
 
+[[Story So Far]]
+
 [[Mechanism of Action]]
 
 ### Structure-Activity Relationships
