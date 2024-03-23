@@ -1,1 +1,1 @@
-Peter to put his 4 protocols he used with students here
+Dr. Peter Rayner to put his 4 protocols he used with students here
