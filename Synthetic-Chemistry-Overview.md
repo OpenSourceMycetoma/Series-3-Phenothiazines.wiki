@@ -1,6 +1,6 @@
 N-Acylation General Procedure:
 
-Acetyl chloride (1.2 equiv) was added to a stirred solution of phenothiazine (1.0 equiv.) in toluene (60 mL) at room temperature. The mixture was heated to reflux for 3 h (monitored by TLC (Petroleum-EtOAc 9:1). Then the solution was allowed to cool to rt and saturated sodium bicarbonate (25 mL) was added. The mixture was extracted with ethyl acetate (2 x 25 mL) and the combined organic layers were washed with 3 M HCl (25 mL), water (2 x 50 mL), dried (MgSO4) and concentrated under reduced pressure to give the crude product. The crude product was recrystallised from ethanol to give the pure product.
+Acetyl chloride (1.2 equiv) was added to a stirred solution of phenothiazine (1.0 equiv.) in toluene (60 mL) at room temperature. The mixture was heated to reflux for 3 h (monitored by TLC (Petroleum-EtOAc 9:1). Then the solution was allowed to cool to rt and saturated sodium bicarbonate (25 mL) was added. The mixture was extracted with ethyl acetate (2 x 25 mL) and the combined organic layers were washed with 3 M HCl (25 mL), water (2 x 50 mL), dried (MgSO4) and concentrated under reduced pressure to give the crude product. The crude product was recrystallised from hot ethanol to give the pure product.
 
 N-Alkylation General Procedure:
 
@@ -8,7 +8,7 @@ Phenothiazine (1.00 g, 5 mmol, 10 equiv.) was added to a stirred solution of
 
 Silane-TFA Reductive Amination General Procedure:
 
-Phenoxazine (1.00 g, 5.45 mmol, 1 equiv.), Trifluoroacetic acid (4.05 mL, 6.03 g, 52.87 mmol, 9.7 equiv.), triethylsilane (8.71 mL, 6.34 g, 54.50 mmol, 10.0 equiv.) and phenylacetaldehyde (1.21 mL, 1.31 g, 10.90 mmol, 2 equiv.) was charged in CH2Cl2 (50 mL) under N2 at 0 °C. The reaction was monitored by TLC (9:1 petrol/EtOAc). Upon completion (ca. 4 hours) the reaction mixture was washed with NaOH (1 x 50 mL) and extracted by EtOAc (3 x 30 mL). The organic layer was then dried in vacuo to give an emerald solid and recrystalised in hot EtOH to give the pure product.
+Phenoxazine (1.00 g, 5.45 mmol, 1 equiv.), Trifluoroacetic acid (4.05 mL, 6.03 g, 52.87 mmol, 9.7 equiv.), triethylsilane (8.71 mL, 6.34 g, 54.50 mmol, 10.0 equiv.) and phenylacetaldehyde (1.21 mL, 1.31 g, 10.90 mmol, 2 equiv.) was charged in CH2Cl2 (50 mL) under N2 at 0 °C. The reaction was monitored by TLC (9:1 petrol/EtOAc). Upon completion (ca. 4 hours) the reaction mixture was washed with NaOH (1 x 50 mL) and extracted by EtOAc (3 x 30 mL). The organic layer was then dried in vacuo to give an emerald green solid that was recrystalised in hot EtOH to give the pure product.
 
 N-Sulfonylation General Procedure:
 
