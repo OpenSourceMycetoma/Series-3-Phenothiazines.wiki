@@ -1,6 +1,6 @@
 N-Acylation General Procedure:
 
-Acyl chloride (1.2 equiv) was added to a stirred solution of phenothiazine (1.0 equiv.) in toluene (60 mL) at room temperature. The mixture was heated to reflux for 3 hours (monitored by TLC (Petroleum-EtOAc 9:1). Then the solution was allowed to cool to rt and saturated aqueous sodium bicarbonate (25 mL) was added. The mixture was extracted with ethyl acetate (2 x 25 mL) and the combined organic layers were washed with 3 M aqueous hydrochloric acid solution (1 x 25 mL), water (2 x 50 mL), dried (anhydrous MgSO4) and concentrated under reduced pressure to give the crude product. The crude product was recrystallized from hot ethanol to give the pure product as a crystalline powder.
+Acyl chloride (1.2 equiv) was added to a solution of phenothiazine (1.0 equiv.) in toluene (60 mL) at room temperature. The mixture was heated to reflux with stirring for 3 hours (reaction was monitored by TLC (Petroleum-EtOAc 9:1). Then the solution was allowed to cool to rt and saturated aqueous sodium bicarbonate (25 mL) was added. The mixture was extracted with ethyl acetate (2 x 25 mL) and the combined organic layers were washed with 3 M aqueous hydrochloric acid solution (1 x 25 mL), water (2 x 50 mL), dried (anhydrous MgSO4) and concentrated under reduced pressure to give the crude product. The crude product was recrystallized from hot ethanol to give the pure product as a crystalline powder.
 
 N-Alkylation General Procedure:
 
