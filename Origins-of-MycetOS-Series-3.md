@@ -1,0 +1,1 @@
+Phenothiazines and related compounds have a rich history of medical use spanning many decades. While there usefulness in treating depression, bipolar disorder and allergic reactions was rapidly revealed, experiments showing promising antifungal and antiprotozoal activities have been conducted since the 1980's
