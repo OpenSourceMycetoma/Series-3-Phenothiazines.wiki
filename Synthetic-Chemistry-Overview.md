@@ -8,7 +8,7 @@ Phenothiazine (1.00 g, 5 mmol, 10 equiv.) was added to a stirred solution of
 
 Triethylsilane-TFA Reductive Amination General Procedure:
 
-Phenoxazine (1.00 g, 5.45 mmol, 1 equiv.), Trifluoroacetic acid (4.05 mL, 6.03 g, 52.87 mmol, 9.7 equiv.), triethylsilane (8.71 mL, 6.34 g, 54.50 mmol, 10.0 equiv.) and phenylacetaldehyde (1.21 mL, 1.31 g, 10.90 mmol, 2 equiv.) was charged in CH2Cl2 (50 mL) under N2 at 0 °C. The reaction was monitored by TLC (Petroleum ether-EtOAc 9:1). Upon completion (~4 hours) the reaction mixture was washed with NaOH solution (1 x 50 mL) and extracted by EtOAc (3 x 30 mL). The organic layer was then dried in vacuo to give an emerald green solid that was recrystallized in hot ethanol to give the pure product as a crystalline powder.
+Phenoxazine (1.00 g, 5.45 mmol, 1 equiv.), Trifluoroacetic acid (4.05 mL, 6.03 g, 52.87 mmol, 9.7 equiv.), triethylsilane (8.71 mL, 6.34 g, 54.50 mmol, 10.0 equiv.) and phenylacetaldehyde (1.21 mL, 1.31 g, 10.90 mmol, 2 equiv.) was charged in CH2Cl2 (50 mL) under N2 at 0 °C. The reaction was monitored by TLC (Petroleum ether-EtOAc 9:1). Upon completion (~4 hours) the reaction mixture was washed with NaOH solution (need to insert strength here) (1 x 50 mL) and extracted by EtOAc (3 x 30 mL). The organic layer was then dried in vacuo to give an emerald green solid that was recrystallized in hot ethanol to give the pure product as a crystalline powder.
 
 N-Sulfonylation General Procedure:
 
