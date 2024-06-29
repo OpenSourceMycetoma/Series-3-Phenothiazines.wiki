@@ -1,1 +1,1 @@
-Unknown, targets such as calmodulin and The eukaryotic FACT complex have been proposed
+Unknown, targets such as calmodulin and the eukaryotic FACT complex have been proposed
