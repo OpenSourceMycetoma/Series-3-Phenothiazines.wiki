@@ -1,1 +1,1 @@
-Unknown, targets such as calmodulin and the eukaryotic FACT complex have been proposed
+While calmodulin, the eukaryotic FACT complex and DNA itself have been proposed as possible targets, the exact mechanism of Series 3 remains unknown.
