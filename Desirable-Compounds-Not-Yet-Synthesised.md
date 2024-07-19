@@ -4,6 +4,8 @@
 ![acridone](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines/assets/3164942/cff2fee5-3107-44f5-81ca-cc80808857bd)
 ![13214231](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines/assets/3164942/9226ef01-98d2-4467-97a2-be9a09df21a2)
 ![CompoundNew](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines/assets/3164942/5fd18e7d-40a4-48ce-bdca-de7c8ba00e16)
+![image](https://github.com/user-attachments/assets/98f7d93d-3d84-4b3d-80cd-1b41d3c9b7c7)
+
 <br>
 <br>
 <br>
