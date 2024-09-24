@@ -1,0 +1,1 @@
+TODO: summarize the lack of potency of the N-alkyl phenothiazine class and explain the pivot to compounds more similar to curaxin 137
