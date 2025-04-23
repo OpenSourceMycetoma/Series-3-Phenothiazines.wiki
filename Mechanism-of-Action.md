@@ -1,1 +1,1 @@
-While calmodulin, the eukaryotic FACT complex and DNA itself have been proposed as possible targets, the exact mechanism of Series 3 remains unknown.
+While calmodulin, the eukaryotic FACT complex and the fungal YakA kinase have been proposed as possible targets, the exact mechanism of Series 3 remains unknown.
